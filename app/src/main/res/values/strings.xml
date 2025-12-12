@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Actividad1</string>
+    <string name="nombre_1">Ivan</string>
+    <string name="nombre_2">Carlos</string>
+    <string name="nombre_3">Salvador</string>
+    <string name="nombre_4">Victor</string>
+    <string name="nombre_5">Mauricio</string>
+
+
+</resources>
